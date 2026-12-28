@@ -1,12 +1,12 @@
 //
-//  SwitchBot_for_WatchOSApp.swift
-//  SwitchBot for WatchOS Watch App
+//  BTSBAWApp.swift
+//  BTSBAW Watch App
 //
 
 import SwiftUI
 
 @main
-struct SwitchBot_for_WatchOS_Watch_AppApp: App {
+struct BTSBAWApp: App {
     @State private var scanner = CurtainScanner()
     @Environment(\.scenePhase) private var scenePhase
 

@@ -16,8 +16,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "5B1A3C1230DD000100C3A7F1"
-               BuildableName = "SwitchBot for WatchOS Watch App.app"
-               ReferencedContainer = "container:SwitchBot for WatchOS.xcodeproj">
+               BuildableName = "BTSBAW Watch App.app"
+               ReferencedContainer = "container:BTSBAW.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -29,8 +29,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "5B1A3C1130DD000100C3A7F1"
-               BuildableName = "SwitchBot for WatchOS.app"
-               ReferencedContainer = "container:SwitchBot for WatchOS.xcodeproj">
+               BuildableName = "BTSBAW.app"
+               ReferencedContainer = "container:BTSBAW.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -47,8 +47,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "5B1A3C1330DD000100C3A7F1"
-               BuildableName = "SwitchBot for WatchOS Watch AppTests.xctest"
-               ReferencedContainer = "container:SwitchBot for WatchOS.xcodeproj">
+               BuildableName = "BTSBAW Watch AppTests.xctest"
+               ReferencedContainer = "container:BTSBAW.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -69,8 +69,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "5B1A3C1230DD000100C3A7F1"
-            BuildableName = "SwitchBot for WatchOS Watch App.app"
-            ReferencedContainer = "container:SwitchBot for WatchOS.xcodeproj">
+            BuildableName = "BTSBAW Watch App.app"
+            ReferencedContainer = "container:BTSBAW.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -85,8 +85,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "5B1A3C1230DD000100C3A7F1"
-            BuildableName = "SwitchBot for WatchOS Watch App.app"
-            ReferencedContainer = "container:SwitchBot for WatchOS.xcodeproj">
+            BuildableName = "BTSBAW Watch App.app"
+            ReferencedContainer = "container:BTSBAW.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

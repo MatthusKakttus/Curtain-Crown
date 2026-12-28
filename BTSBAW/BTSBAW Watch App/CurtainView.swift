@@ -1,6 +1,6 @@
 //
 //  CurtainView.swift
-//  SwitchBot for WatchOS Watch App
+//  BTSBAW Watch App
 //
 //  Controls one curtain. The Digital Crown picks a position, which has to be
 //  confirmed: brushing against the crown must not move a curtain.

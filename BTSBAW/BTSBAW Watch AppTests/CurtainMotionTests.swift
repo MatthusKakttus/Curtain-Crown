@@ -1,13 +1,13 @@
 //
 //  CurtainMotionTests.swift
-//  SwitchBot for WatchOS Watch AppTests
+//  BTSBAW Watch AppTests
 //
 //  The estimate, replayed on what a real Curtain 3 reported at each speed.
 //
 
 import Foundation
 import Testing
-@testable import SwitchBot_for_WatchOS_Watch_App
+@testable import BTSBAW_Watch_App
 
 struct CurtainMotionTests {
     struct Recording: Sendable {

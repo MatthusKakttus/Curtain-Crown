@@ -1,4 +1,4 @@
-# SwitchBot for WatchOS
+# BTSBAW
 
 A watch-only app (watchOS 10 and later) that controls the SwitchBot **Curtain 3**
 over Bluetooth, straight from the Apple Watch: no iPhone app, hub or account. It
@@ -24,11 +24,14 @@ is a Swift port of the curtain part of pySwitchbot; other devices are ignored.
 | `CurtainScanner.swift`      | Bluetooth scan, Curtain 3 detection                  | `adv_parser.py`, `discovery.py` |
 | `Curtain.swift`             | State of one curtain, following it while it moves    | `curtain.py`                    |
 | `CurtainMotion.swift`       | Estimated position while a curtain moves             |                                 |
-| `SimulatedCurtain.swift`    | Demo curtain: the simulator has no Bluetooth         |                                 |
+| `SimulatedCurtain.swift`    | Demo curtain, also used in the simulator             |                                 |
+| `AboutView.swift`           | Privacy policy, support address and license          |                                 |
 
-The `SwitchBot for WatchOS` target holds no code: it is the container the App
-Store requires around a watch-only app. Run the `SwitchBot for WatchOS Watch App`
-scheme.
+The `BTSBAW` target holds no code: it is the container the App Store requires
+around a watch-only app. Run the `BTSBAW Watch App` scheme.
+
+The texts for App Store Connect are in [`AppStore/testflight.md`](AppStore/testflight.md),
+the privacy and support pages in [`docs`](../docs).
 
 ## Delay and schedules
 
@@ -70,8 +73,8 @@ Seen on the same curtain:
 ## Tests
 
 ```sh
-xcodebuild test -project "SwitchBot for WatchOS.xcodeproj" \
-  -scheme "SwitchBot for WatchOS Watch App" \
+xcodebuild test -project "BTSBAW.xcodeproj" \
+  -scheme "BTSBAW Watch App" \
   -destination 'platform=watchOS Simulator,name=Apple Watch Series 9 (45mm),OS=10.0' \
   -destination 'platform=watchOS Simulator,name=Apple Watch Series 12 (46mm),OS=27.2'
 ```

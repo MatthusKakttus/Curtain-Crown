@@ -1,6 +1,6 @@
 //
 //  CurtainPlan.swift
-//  SwitchBot for WatchOS Watch App
+//  BTSBAW Watch App
 //
 //  The delay and the schedules stored in the curtain. They run without the
 //  watch, and the SwitchBot app edits the same ones: every change starts from

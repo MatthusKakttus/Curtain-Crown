@@ -1,6 +1,6 @@
 //
 //  Curtain.swift
-//  SwitchBot for WatchOS Watch App
+//  BTSBAW Watch App
 //
 //  One curtain: what is known about it, and the commands it takes.
 //

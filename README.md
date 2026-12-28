@@ -1,4 +1,6 @@
-# SwitchBot Curtain 3 for Apple Watch
+# BTSBAW
+
+_BlueTooth SwitchBot Apple Watch_
 
 A watchOS app that controls the **SwitchBot Curtain 3** straight from the wrist,
 over Bluetooth only: no iPhone app, hub, account or internet connection.
@@ -20,19 +22,21 @@ SwitchBot device, so I can't test them. For anything else, use
 - Add, edit, turn off and delete schedules. The curtain stores them, up to five,
   so they run without the watch.
 - Show the battery level, and the position while the curtain moves.
+- Try all of it with a demo curtain, without a Curtain 3.
 
 ## Requirements
 
 - An Apple Watch with watchOS 10 or later.
 - A Curtain 3 that has been set up and calibrated in the SwitchBot app.
-- A Mac with Xcode 27 to install the app: it is not on the App Store.
+- A Mac with Xcode 27 to install the app. It is not on the App Store, and a public
+  TestFlight beta is being prepared.
 
 ## Installing
 
-1. Open `SwitchBot for WatchOS/SwitchBot for WatchOS.xcodeproj` in Xcode.
+1. Open `BTSBAW/BTSBAW.xcodeproj` in Xcode.
 2. Under Signing & Capabilities, choose your own team and change the bundle
    identifiers, for all targets.
-3. Select the `SwitchBot for WatchOS Watch App` scheme and your watch, then run.
+3. Select the `BTSBAW Watch App` scheme and your watch, then run.
 4. Allow Bluetooth when the watch asks, and stay close to the curtain.
 
 If the curtain does not show up or does not respond, quit the SwitchBot app on
@@ -47,8 +51,15 @@ your other devices: it may be holding the connection.
   hour earlier or later until they are edited.
 - QuietDrift takes about ten seconds to start moving.
 
-The [app's own README](SwitchBot%20for%20WatchOS/README.md) covers the code, the
+The [app's own README](BTSBAW/README.md) covers the code, the
 Bluetooth commands and the tests.
+
+## Privacy and support
+
+The app collects no data: see the
+[privacy policy](https://matthuskakttus.github.io/BTSBAW/privacy.html). For help,
+see the [support page](https://matthuskakttus.github.io/BTSBAW/support.html) or
+open an [issue](https://github.com/MatthusKakttus/BTSBAW/issues).
 
 ## The Python library
 
@@ -62,4 +73,5 @@ Thanks to the [pySwitchbot](https://github.com/sblibs/pySwitchbot) contributors,
 and to [ha-switchbot-ble](https://github.com/KifKick/ha-switchbot-ble) for its
 notes on delays and schedules.
 
-[MIT](LICENSE). Not affiliated with SwitchBot.
+[MIT](LICENSE). An independent app, not made by, affiliated with or endorsed by
+SwitchBot.

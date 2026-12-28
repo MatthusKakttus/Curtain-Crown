@@ -1,6 +1,6 @@
 //
 //  SchedulesView.swift
-//  SwitchBot for WatchOS Watch App
+//  BTSBAW Watch App
 //
 //  The schedules stored in the curtain, and the editor for one of them.
 //

@@ -1,6 +1,6 @@
 //
 //  CurtainOptionsView.swift
-//  SwitchBot for WatchOS Watch App
+//  BTSBAW Watch App
 //
 //  The speed used by the buttons, and the way to the delay and the schedules.
 //

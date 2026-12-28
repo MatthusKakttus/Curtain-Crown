@@ -1,6 +1,6 @@
 //
 //  CurtainScanner.swift
-//  SwitchBot for WatchOS Watch App
+//  BTSBAW Watch App
 //
 //  Finds the Curtain 3s nearby and keeps them up to date from what they
 //  advertise. Other SwitchBot devices are ignored.
@@ -18,6 +18,8 @@ final class CurtainScanner: NSObject {
     @ObservationIgnored private var central: CBCentralManager?
     @ObservationIgnored private var connections: [UUID: CurtainConnection] = [:]
     @ObservationIgnored private var isStarted = false
+    /// A simulated curtain, until the app is started again.
+    private(set) var showsDemo = false
 
     private static let serviceDataKeys = [CBUUID(string: "FD3D"), CBUUID(string: "0D00")]
 
@@ -27,15 +29,19 @@ final class CurtainScanner: NSObject {
         #if targetEnvironment(simulator)
             // The simulator has no Bluetooth.
             bluetoothState = .poweredOn
-            if curtains.isEmpty {
-                curtains = [.simulated()]
-            }
+            showDemo()
         #else
             if central == nil {
                 central = CBCentralManager(delegate: self, queue: .main)
             }
             scanIfReady()
         #endif
+    }
+
+    func showDemo() {
+        guard !showsDemo else { return }
+        showsDemo = true
+        curtains.append(.simulated())
     }
 
     func stop() {

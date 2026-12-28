@@ -1,6 +1,6 @@
 //
 //  DelayView.swift
-//  SwitchBot for WatchOS Watch App
+//  BTSBAW Watch App
 //
 //  The pending delay, or the choices for a new one.
 //

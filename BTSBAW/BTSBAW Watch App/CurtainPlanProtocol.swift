@@ -1,6 +1,6 @@
 //
 //  CurtainPlanProtocol.swift
-//  SwitchBot for WatchOS Watch App
+//  BTSBAW Watch App
 //
 //  The bytes of the delay and the schedules a Curtain 3 keeps, which
 //  pySwitchbot does not cover. Checked on a Curtain 3 with firmware 1.2.

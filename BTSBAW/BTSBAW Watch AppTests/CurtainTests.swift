@@ -1,11 +1,11 @@
 //
 //  CurtainTests.swift
-//  SwitchBot for WatchOS Watch AppTests
+//  BTSBAW Watch AppTests
 //
 
 import Foundation
 import Testing
-@testable import SwitchBot_for_WatchOS_Watch_App
+@testable import BTSBAW_Watch_App
 
 /// Records what is sent and replies from a closure.
 @MainActor
