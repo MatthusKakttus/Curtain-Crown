@@ -36,15 +36,6 @@ pytest = ">=7,<10"
 pytest-cov = ">=3,<8"
 pytest-asyncio = ">=0.19,<1.6"
 
-[tool.semantic_release]
-branch = "main"
-# Existing release tags have no "v" prefix (e.g. 2.2.0), unlike PSR's default
-# "v{version}"; without this PSR finds no prior release and bumps from 0.0.0.
-tag_format = "{version}"
-version_toml = ["pyproject.toml:tool.poetry.version"]
-version_variables = ["switchbot/__version__.py:__version__"]
-build_command = "pip install poetry && poetry build"
-
 [tool.pytest.ini_options]
 addopts = "--cov=switchbot --cov-report=term-missing"
 
