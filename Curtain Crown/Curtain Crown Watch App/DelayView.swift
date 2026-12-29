@@ -10,7 +10,6 @@ import SwiftUI
 struct DelayView: View {
     let plan: CurtainPlan
 
-    @State private var hours = 0
     @State private var minutes = 15
     @State private var position = 100
     @State private var speed: CurtainSpeed
@@ -63,22 +62,23 @@ struct DelayView: View {
     @ViewBuilder
     private var choices: some View {
         Section {
-            HourMinutePicker(hour: $hours, minute: $minutes) {
-                Text("\($0) h")
-            } minuteLabel: {
-                Text("\($0) min")
+            WheelsLink(
+                title: "Wait",
+                value: Text(
+                    Duration.seconds(minutes * 60),
+                    format: .units(allowed: [.hours, .minutes], width: .abbreviated))
+            ) {
+                DurationWheels(minutes: $minutes)
             }
-        }
-        Section {
             PositionPicker(position: $position)
             Picker("Speed", selection: $speed) { SpeedOptions() }
                 .pickerStyle(.navigationLink)
         }
         Button("Start") {
-            let due = Date.now.addingTimeInterval(Double(hours * 3600 + minutes * 60))
+            let due = Date.now.addingTimeInterval(Double(minutes * 60))
             Task { await plan.setDelay(CurtainDelay(due: due, speed: speed, position: position)) }
         }
-        .disabled(hours == 0 && minutes == 0)
+        .disabled(minutes == 0)
     }
 }
 

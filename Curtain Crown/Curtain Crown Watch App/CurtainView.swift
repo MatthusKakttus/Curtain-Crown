@@ -25,8 +25,13 @@ struct CurtainView: View {
     /// The position picked with the crown and not confirmed yet.
     private var choice: Int? {
         guard abs(crown - crownAtRest) >= 0.5 else { return nil }
-        let position = Int(crown.rounded() * Self.percentPerStep)
+        let position = Self.position(atStep: crown)
         return position == curtain.position ? nil : position
+    }
+
+    /// The crown's value briefly goes past either end of its range.
+    static func position(atStep step: Double) -> Int {
+        min(100, max(0, Int(step.rounded() * percentPerStep)))
     }
 
     var body: some View {

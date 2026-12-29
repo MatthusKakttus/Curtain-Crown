@@ -45,7 +45,7 @@ struct ContentView: View {
             case .unauthorized:
                 message(
                     "No Bluetooth Access", systemImage: nil,
-                    "Turn on Curtain Crown in Settings, Privacy & Security, Bluetooth.")
+                    "Allow it in Settings, Privacy & Security, Bluetooth. Greyed out? Use your iPhone.")
             case .unsupported:
                 message(
                     "Bluetooth Not Available",

@@ -152,33 +152,72 @@ struct SpeedOptions: View {
     }
 }
 
-/// Two wheels in a list row, where a `DatePicker` is cut off on watchOS 10.
-struct HourMinutePicker: View {
-    @Binding var hour: Int
-    @Binding var minute: Int
-    @ViewBuilder let hourLabel: (Int) -> Text
-    @ViewBuilder let minuteLabel: (Int) -> Text
-
-    private enum Wheel { case hours, minutes }
-    @FocusState private var focus: Wheel?
+/// A list row that opens wheels on a page of their own: inside a list, the
+/// minutes do not reliably get the crown.
+struct WheelsLink<Wheels: View>: View {
+    let title: LocalizedStringKey
+    let value: Text
+    @ViewBuilder let wheels: () -> Wheels
 
     var body: some View {
-        // On watchOS 10, a tap anywhere in a list row focuses its first wheel.
+        NavigationLink {
+            wheels()
+                .navigationTitle(title)
+        } label: {
+            VStack(alignment: .leading) {
+                Text(title)
+                value
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+            }
+        }
+    }
+}
+
+struct TimeWheels: View {
+    /// Since midnight.
+    @Binding var minutes: Int
+
+    /// On a day without a clock change, when an hour would be missing.
+    private static let midnight =
+        Calendar.current.date(from: DateComponents(year: 2001, month: 1, day: 1)) ?? .now
+
+    private var date: Binding<Date> {
+        Binding {
+            Self.midnight.addingTimeInterval(Double(minutes * 60))
+        } set: {
+            let time = Calendar.current.dateComponents([.hour, .minute], from: $0)
+            minutes = (time.hour ?? 0) * 60 + (time.minute ?? 0)
+        }
+    }
+
+    var body: some View {
+        DatePicker("Time", selection: date, displayedComponents: .hourAndMinute)
+            .labelsHidden()
+    }
+}
+
+/// Not a `DatePicker`, which would show AM or PM.
+struct DurationWheels: View {
+    @Binding var minutes: Int
+
+    private var hour: Binding<Int> {
+        Binding { minutes / 60 } set: { minutes = $0 * 60 + minutes % 60 }
+    }
+    private var minute: Binding<Int> {
+        Binding { minutes % 60 } set: { minutes = minutes / 60 * 60 + $0 }
+    }
+
+    var body: some View {
         HStack {
-            Picker("Hours", selection: $hour) {
-                ForEach(0..<24, id: \.self) { hourLabel($0).tag($0) }
+            Picker("Hours", selection: hour) {
+                ForEach(0..<24, id: \.self) { Text("\($0) h").tag($0) }
             }
-            .focused($focus, equals: .hours)
-            .simultaneousGesture(TapGesture().onEnded { focus = .hours })
-            Picker("Minutes", selection: $minute) {
-                ForEach(0..<60, id: \.self) { minuteLabel($0).tag($0) }
+            Picker("Minutes", selection: minute) {
+                ForEach(0..<60, id: \.self) { Text("\($0) min").tag($0) }
             }
-            .focused($focus, equals: .minutes)
-            .simultaneousGesture(TapGesture().onEnded { focus = .minutes })
         }
         .pickerStyle(.wheel)
-        .frame(height: 70)
-        .listRowBackground(Color.clear)
     }
 }
 

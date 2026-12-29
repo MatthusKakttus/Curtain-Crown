@@ -114,4 +114,9 @@ struct CurtainMotionTests {
         let fits5 = motion.read(25, at: start + .seconds(1))
         #expect(!fits5)
     }
+
+    @Test(arguments: [(-1.0, 0), (-0.4, 0), (0.0, 0), (9.6, 50), (20.0, 100), (21.0, 100)])
+    @MainActor func crownStaysInRange(step: Double, position: Int) {
+        #expect(CurtainView.position(atStep: step) == position)
+    }
 }
