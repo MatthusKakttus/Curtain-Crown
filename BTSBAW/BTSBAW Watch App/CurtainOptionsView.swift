@@ -159,14 +159,22 @@ struct HourMinutePicker: View {
     @ViewBuilder let hourLabel: (Int) -> Text
     @ViewBuilder let minuteLabel: (Int) -> Text
 
+    private enum Wheel { case hours, minutes }
+    @FocusState private var focus: Wheel?
+
     var body: some View {
+        // On watchOS 10, a tap anywhere in a list row focuses its first wheel.
         HStack {
             Picker("Hours", selection: $hour) {
                 ForEach(0..<24, id: \.self) { hourLabel($0).tag($0) }
             }
+            .focused($focus, equals: .hours)
+            .simultaneousGesture(TapGesture().onEnded { focus = .hours })
             Picker("Minutes", selection: $minute) {
                 ForEach(0..<60, id: \.self) { minuteLabel($0).tag($0) }
             }
+            .focused($focus, equals: .minutes)
+            .simultaneousGesture(TapGesture().onEnded { focus = .minutes })
         }
         .pickerStyle(.wheel)
         .frame(height: 70)

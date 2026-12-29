@@ -44,15 +44,17 @@ struct ContentView: View {
                     "Turn it on in Settings to control your curtains.")
             case .unauthorized:
                 message(
-                    "No Bluetooth Access", systemImage: "lock",
-                    "Allow it in Settings, under Privacy & Security.")
+                    "No Bluetooth Access", systemImage: nil,
+                    "Turn on BTSBAW in Settings, Privacy & Security, Bluetooth.")
             case .unsupported:
                 message(
                     "Bluetooth Not Available",
                     systemImage: "antenna.radiowaves.left.and.right.slash", nil)
             default:
                 if scanner.curtains.isEmpty {
-                    message("Looking for a Curtain 3…", systemImage: nil, "Stay close to it.")
+                    message(
+                        "Looking for a Curtain 3…", systemImage: nil, "Stay close to it.",
+                        isSearching: true)
                 } else {
                     list
                 }
@@ -68,9 +70,10 @@ struct ContentView: View {
         }
     }
 
-    /// Why there is no curtain, or a spinner without an image.
+    /// Why there is no curtain.
     private func message(
-        _ title: LocalizedStringKey, systemImage: String?, _ description: LocalizedStringKey?
+        _ title: LocalizedStringKey, systemImage: String?, _ description: LocalizedStringKey?,
+        isSearching: Bool = false
     ) -> some View {
         ScrollView {
             // The button has to fit on the smallest watch.
@@ -79,7 +82,7 @@ struct ContentView: View {
                     Image(systemName: systemImage)
                         .font(.title3)
                         .foregroundStyle(.secondary)
-                } else {
+                } else if isSearching {
                     ProgressView()
                         .frame(height: 20)
                 }
