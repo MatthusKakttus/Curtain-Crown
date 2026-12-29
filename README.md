@@ -6,7 +6,7 @@
       <a href="https://testflight.apple.com/join/dVH38WgQ"><img src="docs/icon.png" width="96" height="96" alt="Curtain Crown icon"></a>
     </td>
     <td>
-      <strong><a href="https://testflight.apple.com/join/dVH38WgQ">Join the beta on TestFlight</a></strong><br>
+      <a href="https://testflight.apple.com/join/dVH38WgQ"><img src="docs/testflight.svg" width="190" height="56" alt="Join the beta on TestFlight"></a><br>
       Waiting for Apple's review: the app will be available<br>
       on TestFlight once it is approved.
     </td>
