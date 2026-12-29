@@ -1,5 +1,18 @@
 # Curtain Crown
 
+<table>
+  <tr>
+    <td>
+      <a href="https://testflight.apple.com/join/dVH38WgQ"><img src="docs/icon.png" width="96" height="96" alt="Curtain Crown icon"></a>
+    </td>
+    <td>
+      <strong><a href="https://testflight.apple.com/join/dVH38WgQ">Join the beta on TestFlight</a></strong><br>
+      Waiting for Apple's review: the app will be available<br>
+      on TestFlight once it is approved.
+    </td>
+  </tr>
+</table>
+
 A watchOS app that controls the **SwitchBot Curtain 3** straight from the wrist,
 over Bluetooth only: no iPhone app, hub, account or internet connection.
 
@@ -26,10 +39,13 @@ SwitchBot device, so I can't test them. For anything else, use
 
 - An Apple Watch with watchOS 10 or later.
 - A Curtain 3 that has been set up and calibrated in the SwitchBot app.
-- A Mac with Xcode 27 to install the app. It is not on the App Store, and a public
-  TestFlight beta is being prepared.
 
 ## Installing
+
+Once Apple has approved the beta, install the app with
+[TestFlight](https://testflight.apple.com/join/dVH38WgQ). It is not on the App Store.
+
+To build it yourself, on a Mac with Xcode 27:
 
 1. Open `Curtain Crown/Curtain Crown.xcodeproj` in Xcode.
 2. Under Signing & Capabilities, choose your own team and change the bundle
