@@ -1,6 +1,6 @@
 //
 //  CurtainScanner.swift
-//  BTSBAW Watch App
+//  Curtain Crown Watch App
 //
 //  Finds the Curtain 3s nearby and keeps them up to date from what they
 //  advertise. Other SwitchBot devices are ignored.

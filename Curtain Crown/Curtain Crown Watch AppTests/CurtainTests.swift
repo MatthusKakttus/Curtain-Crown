@@ -1,11 +1,11 @@
 //
 //  CurtainTests.swift
-//  BTSBAW Watch AppTests
+//  Curtain Crown Watch AppTests
 //
 
 import Foundation
 import Testing
-@testable import BTSBAW_Watch_App
+@testable import Curtain_Crown_Watch_App
 
 /// Records what is sent and replies from a closure.
 @MainActor

@@ -1,6 +1,6 @@
 //
 //  DelayView.swift
-//  BTSBAW Watch App
+//  Curtain Crown Watch App
 //
 //  The pending delay, or the choices for a new one.
 //

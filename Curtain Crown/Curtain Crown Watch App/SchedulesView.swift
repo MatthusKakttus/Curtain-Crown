@@ -1,6 +1,6 @@
 //
 //  SchedulesView.swift
-//  BTSBAW Watch App
+//  Curtain Crown Watch App
 //
 //  The schedules stored in the curtain, and the editor for one of them.
 //

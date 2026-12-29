@@ -1,6 +1,6 @@
 //
 //  CurtainConnection.swift
-//  BTSBAW Watch App
+//  Curtain Crown Watch App
 //
 //  The Bluetooth link to one curtain: connects when there is something to send,
 //  and hangs up once it has been idle for a while.

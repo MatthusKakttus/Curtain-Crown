@@ -1,6 +1,6 @@
 //
 //  CurtainOptionsView.swift
-//  BTSBAW Watch App
+//  Curtain Crown Watch App
 //
 //  The speed used by the buttons, and the way to the delay and the schedules.
 //

@@ -1,4 +1,4 @@
-# BTSBAW
+# Curtain Crown
 
 A watch-only app (watchOS 10 and later) that controls the SwitchBot **Curtain 3**
 over Bluetooth, straight from the Apple Watch: no iPhone app, hub or account. It
@@ -27,8 +27,8 @@ is a Swift port of the curtain part of pySwitchbot; other devices are ignored.
 | `SimulatedCurtain.swift`    | Demo curtain, also used in the simulator             |                                 |
 | `AboutView.swift`           | Privacy policy, support address and license          |                                 |
 
-The `BTSBAW` target holds no code: it is the container the App Store requires
-around a watch-only app. Run the `BTSBAW Watch App` scheme.
+The `Curtain Crown` target holds no code: it is the container the App Store requires
+around a watch-only app. Run the `Curtain Crown Watch App` scheme.
 
 The texts for App Store Connect are in [`AppStore/testflight.md`](AppStore/testflight.md),
 the privacy and support pages in [`docs`](../docs).
@@ -73,8 +73,8 @@ Seen on the same curtain:
 ## Tests
 
 ```sh
-xcodebuild test -project "BTSBAW.xcodeproj" \
-  -scheme "BTSBAW Watch App" \
+xcodebuild test -project "Curtain Crown.xcodeproj" \
+  -scheme "Curtain Crown Watch App" \
   -destination 'platform=watchOS Simulator,name=Apple Watch Series 9 (45mm),OS=10.0' \
   -destination 'platform=watchOS Simulator,name=Apple Watch Series 12 (46mm),OS=27.2'
 ```

@@ -1,6 +1,6 @@
 //
 //  CurtainPlanTests.swift
-//  BTSBAW Watch AppTests
+//  Curtain Crown Watch AppTests
 //
 //  The delay and the schedules, checked against what a Curtain 3 with firmware
 //  1.2 replied while the SwitchBot app showed the same ones.
@@ -8,7 +8,7 @@
 
 import Foundation
 import Testing
-@testable import BTSBAW_Watch_App
+@testable import Curtain_Crown_Watch_App
 
 struct CurtainPlanProtocolTests {
     @Test func schedule() throws {

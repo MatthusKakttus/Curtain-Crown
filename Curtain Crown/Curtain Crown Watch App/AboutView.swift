@@ -1,6 +1,6 @@
 //
 //  AboutView.swift
-//  BTSBAW Watch App
+//  Curtain Crown Watch App
 //
 //  Who made the app, what it does with data, and the license of pySwitchbot.
 //
@@ -8,12 +8,12 @@
 import SwiftUI
 
 struct AboutView: View {
-    private static let website = "matthuskakttus.github.io/BTSBAW"
+    private static let website = "matthuskakttus.github.io/Curtain-Crown"
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
-                section("BTSBAW \(version)") {
+                section("Curtain Crown \(version)") {
                     Text("Controls the SwitchBot Curtain 3 over Bluetooth.")
                     Text(
                         "An independent app. It is not made by, affiliated with or endorsed by SwitchBot."
@@ -21,7 +21,7 @@ struct AboutView: View {
                 }
                 section("Privacy") {
                     Text(
-                        "BTSBAW collects no data and never uses the internet. Bluetooth is only used to find and control your curtains."
+                        "Curtain Crown collects no data and never uses the internet. Bluetooth is only used to find and control your curtains."
                     )
                     Text(
                         "The speed you choose is stored on this watch until you delete the app. Delays and schedules are stored in the curtain until you remove them."

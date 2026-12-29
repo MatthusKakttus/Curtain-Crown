@@ -1,6 +1,6 @@
 //
 //  CurtainProtocol.swift
-//  BTSBAW Watch App
+//  Curtain Crown Watch App
 //
 //  The bytes a Curtain 3 understands, ported from pySwitchbot:
 //  `devices/curtain.py`, `devices/base_cover.py` and `adv_parsers/curtain.py`.

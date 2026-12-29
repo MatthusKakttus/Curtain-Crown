@@ -1,13 +1,13 @@
 //
 //  CurtainMotionTests.swift
-//  BTSBAW Watch AppTests
+//  Curtain Crown Watch AppTests
 //
 //  The estimate, replayed on what a real Curtain 3 reported at each speed.
 //
 
 import Foundation
 import Testing
-@testable import BTSBAW_Watch_App
+@testable import Curtain_Crown_Watch_App
 
 struct CurtainMotionTests {
     struct Recording: Sendable {

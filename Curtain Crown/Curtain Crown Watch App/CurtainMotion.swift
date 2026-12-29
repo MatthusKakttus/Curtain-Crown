@@ -1,6 +1,6 @@
 //
 //  CurtainMotion.swift
-//  BTSBAW Watch App
+//  Curtain Crown Watch App
 //
 //  Estimates where a moving curtain is between two readings, so that the
 //  position on screen runs smoothly and never backwards.

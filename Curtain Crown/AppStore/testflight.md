@@ -2,20 +2,20 @@
 
 ## App
 
-- Platform: watchOS. Name: BTSBAW. Bundle ID: `com.matthusk.BTSBAW`
-- Privacy policy: https://matthuskakttus.github.io/BTSBAW/privacy.html
-- Support: https://matthuskakttus.github.io/BTSBAW/support.html
+- Platform: watchOS. Name: Curtain Crown. Bundle ID: `com.matthusk.CurtainCrown`
+- Privacy policy: https://matthuskakttus.github.io/Curtain-Crown/privacy.html
+- Support: https://matthuskakttus.github.io/Curtain-Crown/support.html
 - App privacy: Data Not Collected
 
 ## Beta app description
 
-BTSBAW controls the SwitchBot Curtain 3 from your Apple Watch, over Bluetooth only: no iPhone
+Curtain Crown controls the SwitchBot Curtain 3 from your Apple Watch, over Bluetooth only: no iPhone
 app, hub, account or internet connection. Open, pause and close the curtain, pick a position
 with the Digital Crown, choose its speed, and manage the delay and schedules stored in it.
 
 You need a Curtain 3 that is already set up and calibrated. Without one, tap Try the Demo.
 
-BTSBAW is an independent app. It is not made by, affiliated with or endorsed by SwitchBot.
+Curtain Crown is an independent app. It is not made by, affiliated with or endorsed by SwitchBot.
 
 ## What to test
 
@@ -30,7 +30,7 @@ curtain's firmware version.
 
 ## Review notes
 
-BTSBAW is a watch-only app that controls a motorised curtain opener, the SwitchBot Curtain 3,
+Curtain Crown is a watch-only app that controls a motorised curtain opener, the SwitchBot Curtain 3,
 over Bluetooth Low Energy. There is no account and no server, and the app never uses the
 internet.
 

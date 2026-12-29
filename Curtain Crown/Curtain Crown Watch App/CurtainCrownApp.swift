@@ -1,12 +1,12 @@
 //
-//  BTSBAWApp.swift
-//  BTSBAW Watch App
+//  CurtainCrownApp.swift
+//  Curtain Crown Watch App
 //
 
 import SwiftUI
 
 @main
-struct BTSBAWApp: App {
+struct CurtainCrownApp: App {
     @State private var scanner = CurtainScanner()
     @Environment(\.scenePhase) private var scenePhase
 

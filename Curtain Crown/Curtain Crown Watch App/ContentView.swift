@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  BTSBAW Watch App
+//  Curtain Crown Watch App
 //
 //  The curtains nearby, or why there are none.
 //
@@ -45,7 +45,7 @@ struct ContentView: View {
             case .unauthorized:
                 message(
                     "No Bluetooth Access", systemImage: nil,
-                    "Turn on BTSBAW in Settings, Privacy & Security, Bluetooth.")
+                    "Turn on Curtain Crown in Settings, Privacy & Security, Bluetooth.")
             case .unsupported:
                 message(
                     "Bluetooth Not Available",

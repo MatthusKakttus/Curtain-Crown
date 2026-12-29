@@ -1,13 +1,13 @@
 //
 //  CurtainProtocolTests.swift
-//  BTSBAW Watch AppTests
+//  Curtain Crown Watch AppTests
 //
 //  The bytes, checked against the constants and test data of pySwitchbot.
 //
 
 import Foundation
 import Testing
-@testable import BTSBAW_Watch_App
+@testable import Curtain_Crown_Watch_App
 
 func hex(_ data: [Data]) -> [String] {
     data.map { $0.map { String(format: "%02x", $0) }.joined() }

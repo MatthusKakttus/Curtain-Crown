@@ -1,6 +1,6 @@
 //
 //  Curtain.swift
-//  BTSBAW Watch App
+//  Curtain Crown Watch App
 //
 //  One curtain: what is known about it, and the commands it takes.
 //

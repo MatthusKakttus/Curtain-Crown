@@ -1,6 +1,4 @@
-# BTSBAW
-
-_BlueTooth SwitchBot Apple Watch_
+# Curtain Crown
 
 A watchOS app that controls the **SwitchBot Curtain 3** straight from the wrist,
 over Bluetooth only: no iPhone app, hub, account or internet connection.
@@ -33,10 +31,10 @@ SwitchBot device, so I can't test them. For anything else, use
 
 ## Installing
 
-1. Open `BTSBAW/BTSBAW.xcodeproj` in Xcode.
+1. Open `Curtain Crown/Curtain Crown.xcodeproj` in Xcode.
 2. Under Signing & Capabilities, choose your own team and change the bundle
    identifiers, for all targets.
-3. Select the `BTSBAW Watch App` scheme and your watch, then run.
+3. Select the `Curtain Crown Watch App` scheme and your watch, then run.
 4. Allow Bluetooth when the watch asks, and stay close to the curtain.
 
 If the curtain does not show up or does not respond, quit the SwitchBot app on
@@ -51,15 +49,15 @@ your other devices: it may be holding the connection.
   hour earlier or later until they are edited.
 - QuietDrift takes about ten seconds to start moving.
 
-The [app's own README](BTSBAW/README.md) covers the code, the
+The [app's own README](Curtain%20Crown/README.md) covers the code, the
 Bluetooth commands and the tests.
 
 ## Privacy and support
 
 The app collects no data: see the
-[privacy policy](https://matthuskakttus.github.io/BTSBAW/privacy.html). For help,
-see the [support page](https://matthuskakttus.github.io/BTSBAW/support.html) or
-open an [issue](https://github.com/MatthusKakttus/BTSBAW/issues).
+[privacy policy](https://matthuskakttus.github.io/Curtain-Crown/privacy.html). For help,
+see the [support page](https://matthuskakttus.github.io/Curtain-Crown/support.html) or
+open an [issue](https://github.com/MatthusKakttus/Curtain-Crown/issues).
 
 ## The Python library
 

@@ -1,6 +1,6 @@
 //
 //  SimulatedCurtain.swift
-//  BTSBAW Watch App
+//  Curtain Crown Watch App
 //
 //  A curtain that answers like a real one: to try the app without a Curtain 3,
 //  and for the simulator, which has no Bluetooth.

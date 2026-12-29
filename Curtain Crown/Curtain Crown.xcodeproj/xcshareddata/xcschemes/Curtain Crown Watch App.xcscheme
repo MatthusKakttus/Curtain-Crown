@@ -16,8 +16,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "5B1A3C1230DD000100C3A7F1"
-               BuildableName = "BTSBAW Watch App.app"
-               ReferencedContainer = "container:BTSBAW.xcodeproj">
+               BuildableName = "Curtain Crown Watch App.app"
+               ReferencedContainer = "container:Curtain Crown.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -29,8 +29,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "5B1A3C1130DD000100C3A7F1"
-               BuildableName = "BTSBAW.app"
-               ReferencedContainer = "container:BTSBAW.xcodeproj">
+               BuildableName = "Curtain Crown.app"
+               ReferencedContainer = "container:Curtain Crown.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -47,8 +47,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "5B1A3C1330DD000100C3A7F1"
-               BuildableName = "BTSBAW Watch AppTests.xctest"
-               ReferencedContainer = "container:BTSBAW.xcodeproj">
+               BuildableName = "Curtain Crown Watch AppTests.xctest"
+               ReferencedContainer = "container:Curtain Crown.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -69,8 +69,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "5B1A3C1230DD000100C3A7F1"
-            BuildableName = "BTSBAW Watch App.app"
-            ReferencedContainer = "container:BTSBAW.xcodeproj">
+            BuildableName = "Curtain Crown Watch App.app"
+            ReferencedContainer = "container:Curtain Crown.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -85,8 +85,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "5B1A3C1230DD000100C3A7F1"
-            BuildableName = "BTSBAW Watch App.app"
-            ReferencedContainer = "container:BTSBAW.xcodeproj">
+            BuildableName = "Curtain Crown Watch App.app"
+            ReferencedContainer = "container:Curtain Crown.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
